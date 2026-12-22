@@ -1,0 +1,26 @@
+# ESP32 / PlatformIO / Arduino build artifacts
+.pio/
+.pioenvs/
+.piolibdeps/
+build/
+*.bin
+*.elf
+*.map
+
+# Secrets & local configs (do not commit credentials)
+secrets.h
+config_local.h
+.env
+*.pem
+*.key
+
+# Local logs & private test data
+logs/
+*.log
+*_private.json
+*_real.json
+
+# Editor & OS files
+.vscode/
+.DS_Store
+Thumbs.db
