@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HASD SLP Profile",
+  "type": "object",
+  "required": ["profile_id", "calm_mode", "prompt_fading"],
+  "properties": {
+    "profile_id": { "type": "string", "const": "profile_demo_01" },
+    "calm_mode": {
+      "type": "object",
+      "properties": {
+        "transport_preference": { "type": "string", "enum": ["ble", "local_wifi"] },
+        "max_latency_ms": { "type": "integer", "minimum": 50, "maximum": 2000 }
+      }
+    },
+    "prompt_fading": {
+      "type": "object",
+      "properties": {
+        "cooldown_ms": { "type": "integer", "minimum": 200 },
+        "window_size": { "type": "integer", "minimum": 3 },
+        "manual_slp_hold": { "type": "boolean" }
+      }
+    }
+  }
+}
